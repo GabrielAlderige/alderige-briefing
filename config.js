@@ -8,7 +8,7 @@
 window.BRIEFING_CONFIG = {
   ENDPOINT: '',
   WEB3FORMS_KEY: '',
-  WHATSAPP: '', // número comercial, só dígitos com 55 + DDD
+  WHATSAPP: '5535997014686', // número comercial, só dígitos com 55 + DDD
   EMPRESA: 'Alderige Solutions',
   SITE: 'https://gabrielalderige.github.io/alderige-solutions',
 }
