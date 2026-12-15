@@ -296,7 +296,9 @@
         if (C.WEB3FORMS_KEY) corpo.access_key = C.WEB3FORMS_KEY
         Object.keys(corpo).forEach((k) => Array.isArray(corpo[k]) && (corpo[k] = corpo[k].join(', ')))
         const r = await fetch(C.ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(20000) })
-        enviado = r.ok
+        const j = await r.json().catch(() => ({}))
+        // FormSubmit/Web3Forms respondem 200 com success=false (ex.: formulário ainda não ativado)
+        enviado = r.ok && String(j.success) !== 'false'
       } catch {}
     }
     btn.disabled = false

@@ -6,7 +6,7 @@
 //   - Webhook do n8n / Formspree / API própria: qualquer URL que aceite POST JSON.
 // Sem endpoint, o cliente ainda consegue mandar o resumo pelo WhatsApp (abaixo).
 window.BRIEFING_CONFIG = {
-  ENDPOINT: '',
+  ENDPOINT: 'https://formsubmit.co/ajax/alderigesolutions@gmail.com', // respostas chegam no Gmail da Alderige
   WEB3FORMS_KEY: '',
   WHATSAPP: '5535997014686', // número comercial, só dígitos com 55 + DDD
   EMPRESA: 'Alderige Solutions',
